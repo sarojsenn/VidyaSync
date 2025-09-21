@@ -1,0 +1,303 @@
+[
+  {
+    "date": "2025-09-15 08:57:08",
+    "students": [
+      {
+        "name": "Aadarsh Kumar",
+        "time": "09:05:08",
+        "confidence": 0.9604563858800466
+      },
+      {
+        "name": "Soumava Das",
+        "time": "09:04:08",
+        "confidence": 0.8851641282600552
+      },
+      {
+        "name": "Saroj Sen",
+        "time": "09:09:08",
+        "confidence": 0.8711657089341972
+      },
+      {
+        "name": "Kaustav Biswas",
+        "time": "08:57:08",
+        "confidence": 0.8849186960065928
+      }
+    ]
+  },
+  {
+    "date": "2025-09-16 08:57:08",
+    "students": [
+      {
+        "name": "Aadarsh Kumar",
+        "time": "09:26:08",
+        "confidence": 0.9367183432503611
+      },
+      {
+        "name": "Anudip Das",
+        "time": "09:09:08",
+        "confidence": 0.9197380312175218
+      },
+      {
+        "name": "Kaustav Biswas",
+        "time": "09:27:08",
+        "confidence": 0.8832693482824309
+      },
+      {
+        "name": "Soumava Das",
+        "time": "09:18:08",
+        "confidence": 0.8621824555860591
+      },
+      {
+        "name": "Saroj Sen",
+        "time": "09:05:08",
+        "confidence": 0.9813278155518182
+      }
+    ]
+  },
+  {
+    "date": "2025-09-17 08:57:08",
+    "students": [
+      {
+        "name": "Anudip Das",
+        "time": "09:06:08",
+        "confidence": 0.9148848804869102
+      },
+      {
+        "name": "Soumava Das",
+        "time": "09:05:08",
+        "confidence": 0.9895399813833288
+      },
+      {
+        "name": "Aadarsh Kumar",
+        "time": "09:19:08",
+        "confidence": 0.8695973429380351
+      },
+      {
+        "name": "Saroj Sen",
+        "time": "09:23:08",
+        "confidence": 0.9175598046600145
+      }
+    ]
+  },
+  {
+    "date": "2025-09-18 08:57:08",
+    "students": [
+      {
+        "name": "Anudip Das",
+        "time": "09:16:08",
+        "confidence": 0.8664190589437917
+      },
+      {
+        "name": "Aadarsh Kumar",
+        "time": "09:11:08",
+        "confidence": 0.9443467678994679
+      },
+      {
+        "name": "Soumava Das",
+        "time": "09:03:08",
+        "confidence": 0.8774816737374156
+      }
+    ]
+  },
+  {
+    "date": "2025-09-19 08:57:08",
+    "students": [
+      {
+        "name": "Soumava Das",
+        "time": "08:59:08",
+        "confidence": 0.9870018760840519
+      },
+      {
+        "name": "Saroj Sen",
+        "time": "09:19:08",
+        "confidence": 0.9432281612284728
+      },
+      {
+        "name": "Kaustav Biswas",
+        "time": "09:14:08",
+        "confidence": 0.9764177018898131
+      },
+      {
+        "name": "Anudip Das",
+        "time": "09:08:08",
+        "confidence": 0.8892480313900779
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:07:37",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "11:07:14",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:43:07",
+    "students": [
+      {
+        "name": "Saroj",
+        "time": "11:43:07",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:46:31",
+    "students": [
+      {
+        "name": "Anudip Saha",
+        "time": "11:46:31",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:47:51",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "11:47:51",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:51:18",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "11:51:18",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:51:37",
+    "students": [
+      {
+        "name": "Anudip Saha",
+        "time": "11:51:37",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:53:04",
+    "students": [
+      {
+        "name": "Kaustav Dhar",
+        "time": "11:53:04",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:56:29",
+    "students": [
+      {
+        "name": "Soumava",
+        "time": "11:56:29",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "11:56:36",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "11:56:36",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "12:07:19",
+    "students": [
+      {
+        "name": "Saroj",
+        "time": "12:07:19",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "12:56:59",
+    "students": [
+      {
+        "name": "Sourajit",
+        "time": "12:56:59",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "12:57:13",
+    "students": [
+      {
+        "name": "Sourajit",
+        "time": "12:57:13",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "12:57:23",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "12:57:23",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "12:57:36",
+    "students": [
+      {
+        "name": "Soumava",
+        "time": "12:57:36",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "14:16:04",
+    "students": [
+      {
+        "name": "Anurag",
+        "time": "14:16:04",
+        "status": "Present"
+      }
+    ]
+  },
+  {
+    "date": "2025-09-20",
+    "time": "14:16:12",
+    "students": [
+      {
+        "name": "Saroj Sen",
+        "time": "14:16:12",
+        "status": "Present"
+      }
+    ]
+  }
+]
