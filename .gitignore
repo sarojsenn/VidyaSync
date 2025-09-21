@@ -50,3 +50,12 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+venv/
+ENV/
+.venv
+.env.local
+
+# Biometric data
+# Keeping this commented so users can see the structure but you may want to uncomment
+# Bimetric/people/*
+# !Bimetric/people/README.md

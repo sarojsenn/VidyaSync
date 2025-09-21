@@ -1,15 +1,17 @@
 # VidyaSync - School Attendance App
 
-A modern, responsive React application for managing school attendance with facial recognition technology.
+A modern, responsive React application for managing school attendance with facial recognition technology. VidyaSync uses OpenCV for facial recognition and provides separate portals for teachers and students, making attendance management efficient and reliable.
 
 ## Features
 
 - **Dual Role System**: Teacher and Student portals
-- **Biometric Attendance**: Facial recognition for attendance marking
+- **Biometric Attendance**: Facial recognition for attendance marking using OpenCV
 - **Dark/Light Mode**: Toggle between themes
 - **Responsive Design**: Works on desktop, tablet, and mobile
 - **Data Visualization**: Charts and graphs for attendance analytics
 - **Export Functionality**: Download attendance data in CSV/Excel format
+- **West Bengal Scholarship Information**: Access to various state scholarship schemes
+- **Real-time Attendance Tracking**: Live updates during attendance sessions
 
 ## Component Structure
 
@@ -169,15 +171,22 @@ src/
 - Dark/Light mode toggle
 - Persistent theme preference
 - Smooth transitions between themes
-- Responsive design for all screen sizes+ Vite
+- Responsive design for all screen sizes
+## Facial Recognition System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The facial recognition system uses OpenCV Python implementation in the `Bimetric` directory:
 
-Currently, two official plugins are available:
+- Train face data with `train_faces.py`
+- Process attendance with `attendance_tracker.py`
+- Read attendance from Excel with `add_historical_data.py`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## License
 
-## Expanding the ESLint configuration
+MIT License
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Contributors
+
+- Original implementation by Team VidyaSync
+- Biometric system contributions by OpenCV community
+
+For more information, please contact the project maintainers.
